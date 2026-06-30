@@ -1,4 +1,8 @@
- # Automated Customer Data Cleaning Pipeline Python and Pandas
+# Automated Customer Data Cleaning Pipeline Python and Pandas
+
+[Dashboard Preview](dashboard_screenshot.png)
+[Download Dashboard (.pbix)](Project2_Customer_Data_Cleaning_Dashboard.pbix)
+[cleaned_data.csv](https://github.com/user-attachments/files/29506097/cleaned_data.csv)
 
 ## Project Overview
 In real-world business environments, raw data is rarely ready for analysis. It is often plagued by manual entry bugs, duplicate records, mismatched date formats, and missing values. 
